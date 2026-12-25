@@ -32,10 +32,10 @@ Windows 10 oder 11 x64, ein Prozessor mit x86-64-v3, Microsoft Edge WebView2 sow
 
 ## Quellcode und Lizenz
 
-Der [vollständige Quellcode der Windows-Version](https://github.com/anonymex3/vodka-community/releases/download/v0.9.3/vodka-v0.9.3-source.zip) basiert auf dem [gespiegelten Quellstand v0.9.2](https://git.gtahub.st/github/git.vodka.build--skuza--vodka/releases/tag/v0.9.2). Der Stand für 0.9.3 ist `29a62f5150ada867f2140c5613300e66e435c163`. Der Quellcode des Wechselassistenten sowie Tests stehen in [src](src). Für den Neubau aus diesem Repository die unveränderte Windows-ZIP aus dem Release danebenlegen. Das Ausgabeverzeichnis muss neu sein.
+Die Windows-Version basiert auf dem [gespiegelten Quellstand v0.9.2](https://git.gtahub.st/github/git.vodka.build--skuza--vodka/releases/tag/v0.9.2). Der Stand für 0.9.3 ist `29a62f5150ada867f2140c5613300e66e435c163`. Der Quellcode des Wechselassistenten sowie Tests stehen in [src](src). Für den Neubau aus diesem Repository die unveränderte Windows-ZIP aus dem Release danebenlegen. Das Ausgabeverzeichnis muss neu sein.
 
 ```powershell
 ./src/Build.ps1 -Zip ./vodka-win64.zip -Output ./build
 ```
 
-VODKA Community und der Wechselassistent stehen unter [GPL-3.0-or-later](LICENSE). Die Hinweise zu Komponenten Dritter stehen im Windows- und Quellpaket. Keine Verbindung zum Spielehersteller oder zum ursprünglichen Herausgeber.
+VODKA Community und der Wechselassistent stehen unter [GPL-3.0-or-later](LICENSE). Die Hinweise zu Komponenten Dritter stehen im Windows-Paket. Keine Verbindung zum Spielehersteller oder zum ursprünglichen Herausgeber.
