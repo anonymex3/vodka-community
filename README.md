@@ -1,5 +1,7 @@
 # VODKA Community für Windows
 
+NEW RC:TELEGRAM KANAL: https://t.me/VodkalauncherPC 
+
 **Version 0.9.4 für Windows x64** · [Setup herunterladen](https://github.com/anonymex3/vodka-community/releases/download/v0.9.4/VODKA-Setup.exe) · [Portable ZIP](https://github.com/anonymex3/vodka-community/releases/download/v0.9.4/vodka-win64.zip) · [Alle Dateien und Prüfsummen](https://github.com/anonymex3/vodka-community/releases/tag/v0.9.4)
 
 VODKA Community steht unter der GNU GPL Version 3 oder neuer. Den [zugehörigen Quellcode und die Prüfsummen für 0.9.4 und 0.9.3](https://vodka-community-source.pages.dev/) findest du auf Cloudflare.
