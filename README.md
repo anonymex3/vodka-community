@@ -4,11 +4,19 @@
 
 VODKA Community steht unter der GNU GPL Version 3 oder neuer. Den [zugehörigen Quellcode und die Prüfsummen für 0.9.4 und 0.9.3](https://vodka-community-source.pages.dev/) findest du auf Cloudflare.
 
-VODKA Community ist eine eigenständige Weiterentwicklung von VODKA 0.9.2 von skuza und Mitwirkenden. Ab **0.9.4** prüft der Launcher bei jedem Start automatisch, ob ein Update verfügbar ist. Die Installation beginnt erst nach deiner Bestätigung. Für eine neue Installation genügt das Setup oder die vollständig entpackte Windows-ZIP. Das Spiel ist separat erforderlich.
+VODKA Community ist eine unabhängige Weiterentwicklung von VODKA 0.9.2 von skuza und Mitwirkenden. **Wenn du neu installierst, kannst du direkt mit 0.9.4 starten.** Wähle dafür das Setup oder entpacke die Windows-ZIP vollständig. Eigene Spieldateien sind erforderlich.
+
+## Warum erst 0.9.3 und dann 0.9.4?
+
+**0.9.3 war die Vorinstallation für den Wechsel von 0.9.2.** Der alte Launcher suchte bei einem anderen Dienst nach Updates und konnte unsere Versionen nicht finden. Unser Wechselassistent installierte deshalb zuerst 0.9.3. Diese Version war bereits voll nutzbar. Für die automatische Suche nach Community-Updates waren einmalig zwei zusätzliche Dateien nötig.
+
+**Mit 0.9.4 ist das automatische Update-System komplett.** Unser eigener, signierter Update-Kanal ist jetzt fest im Launcher eingebaut. Alle anderen Funktionen sind gegenüber 0.9.3 unverändert.
+
+Sobald wir eine neue Version freigeben, bietet der Launcher sie dir **beim nächsten Start automatisch an**. Du kannst auch jederzeit unten links auf die Versionsanzeige klicken. Die Installation beginnt erst, wenn du **Aktualisieren & neu starten** bestätigst.
 
 ## Von 0.9.3 auf 0.9.4 aktualisieren
 
-**Update-Prüfung schon aktiviert?** Starte den Launcher neu. Klicke unten links auf **Update v0.9.4** und bestätige mit **Aktualisieren & neu starten**. Über die Versionsanzeige kannst du auch manuell nach Updates suchen.
+**Update-Prüfung schon aktiviert?** Starte den Launcher neu. Wähle unten links **Update v0.9.4** und dann **Aktualisieren & neu starten**.
 
 **Noch nicht aktiviert?** Für 0.9.3 brauchst du einmalig die beiden Dateien aus der Update-ZIP.
 
@@ -16,18 +24,18 @@ VODKA Community ist eine eigenständige Weiterentwicklung von VODKA 0.9.2 von sk
 
 1. Spiel und Launcher vollständig schließen.
 2. Beide Dateien aus der ZIP direkt neben `vodka-launcher.exe` legen. Im selben Ordner müssen `vodka-channel.json` und `vodka-channel.json.sig` liegen. Das gilt für alle Installationsarten von 0.9.3.
-3. Den Launcher neu starten. Über die Versionsanzeige kannst du die Prüfung sofort wiederholen.
+3. Den Launcher neu starten, **Update v0.9.4** wählen und mit **Aktualisieren & neu starten** bestätigen.
 
 Der Launcher prüft die Signatur der Versionsdaten, die Dateigröße und die SHA-256-Prüfsumme des Windows-Pakets von GitHub. Bei gleicher Version erscheint kein Angebot.
 
-**Already on 0.9.3?** Restart the launcher and select **Update v0.9.4**. If you haven't enabled updates yet, close the game and launcher, extract both files from [the update ZIP](https://github.com/anonymex3/vodka-community/releases/download/v0.9.3/VODKA-Updates-0.9.3.zip) next to `vodka-launcher.exe` and restart it. Version 0.9.4 includes automatic checks. Installation requires your confirmation.
+**Already on 0.9.3?** Restart the launcher and select **Update v0.9.4**. If you haven't enabled updates yet, close the game and launcher, extract both files from [the update ZIP](https://github.com/anonymex3/vodka-community/releases/download/v0.9.3/VODKA-Updates-0.9.3.zip) next to `vodka-launcher.exe` and restart it. The switch assistant installs 0.9.3 as a first step for users of 0.9.2. Version 0.9.4 adds the built-in Community update channel and keeps all other features unchanged. New installations can start with 0.9.4 directly. The launcher offers new versions at startup and installs them only after you confirm.
 
 ## Von 0.9.2 über 0.9.3 wechseln
 
-Der ursprüngliche Launcher prüft einen anderen Update-Dienst. Verwende einmalig den [Wechselassistenten für 0.9.3](https://github.com/anonymex3/vodka-community/releases/download/v0.9.3/VODKA-Wechsel-0.9.3.exe). Danach kannst du wie oben beschrieben auf 0.9.4 aktualisieren.
+Verwende einmalig den [Wechselassistenten für 0.9.3](https://github.com/anonymex3/vodka-community/releases/download/v0.9.3/VODKA-Wechsel-0.9.3.exe). Danach kannst du wie oben beschrieben auf 0.9.4 aktualisieren.
 
 1. Spiel und Launcher schließen. Den bisherigen Datenordner einschließlich `settings.ini` vollständig an einem anderen Ort sichern.
-2. **VODKA-Wechsel-0.9.3.exe** herunterladen und öffnen. Die EXE enthält die vollständige Windows-ZIP. Ein weiterer Programm-Download oder eine Deinstallation der alten Version ist überflüssig.
+2. **VODKA-Wechsel-0.9.3.exe** herunterladen und öffnen. Die EXE enthält die vollständige Windows-ZIP. Die alte Installation kann bestehen bleiben.
 3. Einen neuen Ordner auf einem lokalen Laufwerk wählen. Optional unter **Alte Konfiguration wählen** die frühere `launcher-config.json` öffnen. Sie liegt bei einer Standardinstallation üblicherweise in `%APPDATA%\app.skuza.vodka`, bei portablen Installationen neben dem Launcher. Nur der Spielordner wird daraus übernommen. Du kannst diesen Schritt überspringen.
 4. **0.9.3 einrichten** und anschließend **Launcher öffnen** wählen. Künftig öffnest du `vodka-launcher.exe` im neuen Ordner. Der bisherige Startmenüeintrag oder Desktop-Link führt weiter zu 0.9.2.
 5. Vor dem Spielen unter **Einstellungen → Launcher → Ordner** kontrollieren, dass die neue `vodka.exe` und der neue Datenordner aktiv sind. Unter **Spielstände → Andere Ordner mit Spielständen** den bisherigen Datenordner auswählen. Falls nötig über **Ordner wählen** den Ordner angeben, der `7952987A\saves` enthält. **Importieren…** öffnet die Vorschau. Datum und Speicherplätze prüfen, dann **Importieren** bestätigen.
