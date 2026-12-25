@@ -6,7 +6,19 @@
 
 VODKA Community ist eine eigenständige Weiterentwicklung von VODKA 0.9.2 von skuza und Mitwirkenden. Der ursprüngliche Launcher prüft einen anderen Update-Dienst. Für den ersten Wechsel brauchst du einmalig den Download von dieser Seite.
 
-## Umstieg mit einer Datei
+## Schon auf 0.9.3? Automatische Update-Prüfung aktivieren
+
+**[VODKA-Updates-0.9.3.zip herunterladen](https://github.com/anonymex3/vodka-community/releases/download/v0.9.3/VODKA-Updates-0.9.3.zip)** · [Anleitung](https://vodka-community-updates.pages.dev/#updates)
+
+1. Spiel und Launcher vollständig schließen.
+2. Beide Dateien aus der ZIP direkt neben `vodka-launcher.exe` legen. Im selben Ordner müssen `vodka-channel.json` und `vodka-channel.json.sig` liegen. Das gilt für alle Installationsarten von 0.9.3.
+3. Den Launcher neu starten. Über die Versionsanzeige kannst du die Prüfung sofort wiederholen.
+
+Der Launcher prüft ab jetzt bei jedem Start die signierten Versionsdaten. Sobald eine neuere Version verfügbar ist, kannst du sie bestätigen und direkt von GitHub installieren. Bei gleicher Version erscheint kein Angebot.
+
+**Already on 0.9.3?** Close the game and launcher, extract both files from [the update ZIP](https://github.com/anonymex3/vodka-community/releases/download/v0.9.3/VODKA-Updates-0.9.3.zip) next to `vodka-launcher.exe` and restart it. Checks then run automatically at startup. Installation requires your confirmation.
+
+## Von 0.9.2 auf 0.9.3 wechseln
 
 1. Spiel und Launcher schließen. Den bisherigen Datenordner einschließlich `settings.ini` vollständig an einem anderen Ort sichern.
 2. **VODKA-Wechsel-0.9.3.exe** herunterladen und öffnen. Die EXE enthält die vollständige Windows-ZIP. Ein weiterer Programm-Download oder eine Deinstallation der alten Version ist überflüssig.
@@ -26,7 +38,7 @@ Windows 10 oder 11 x64, ein Prozessor mit x86-64-v3, Microsoft Edge WebView2 sow
 
 - Die EXE-Dateien haben keine Windows-Herausgebersignatur. Die Prüfsummenlisten wurden separat mit dem P-256-Schlüssel des Community-Projekts signiert. Vergleiche den SHA-256-Wert des Assistenten aus `Get-FileHash .\VODKA-Wechsel-0.9.3.exe` mit `Wechsel-SHA256.txt`.
 - Mit PowerShell 7.2 oder neuer kannst du die Signatur der Liste prüfen. Verwende dafür eine bereits vertrauenswürdige Kopie des öffentlichen Schlüssels und des Prüfskripts. Die Datei `Wechsel-SHA256.txt.sig` muss neben der Liste liegen.
-- Im neuen Ordner prüft **Installation-pruefen.cmd** die Launcher-Kennung und alle 184 Shader-Dateien. Die automatische Suche nach weiteren Community-Versionen ist bis zur separaten Freischaltung des Update-Kanals deaktiviert.
+- Im neuen Ordner prüft **Installation-pruefen.cmd** die Launcher-Kennung und alle 184 Shader-Dateien.
 
 ```powershell
 ./Verify-File.ps1 -File ./Wechsel-SHA256.txt -PublicKeyFile ./update-key.hex
