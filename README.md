@@ -2,6 +2,8 @@
 
 **Von 0.9.2 auf 0.9.3 wechseln** · [Wechselassistent herunterladen](https://github.com/anonymex3/vodka-community/releases/download/v0.9.3/VODKA-Wechsel-0.9.3.exe) · [Alle Dateien und Prüfsummen](https://github.com/anonymex3/vodka-community/releases/tag/v0.9.3)
 
+[Quellcode der Windows-Version 0.9.3 (ZIP, 23,55 MiB)](https://vodka-community-source.pages.dev/v0.9.3/vodka-v0.9.3-source.zip) · [Prüfsummen und Signatur auf Cloudflare](https://vodka-community-source.pages.dev/) · [Quellcode des Wechselassistenten](https://github.com/anonymex3/vodka-community/tree/v0.9.3/src)
+
 VODKA Community ist eine eigenständige Weiterentwicklung von VODKA 0.9.2 von skuza und Mitwirkenden. Der ursprüngliche Launcher prüft einen anderen Update-Dienst. Für den ersten Wechsel brauchst du einmalig den Download von dieser Seite.
 
 ## Umstieg mit einer Datei
