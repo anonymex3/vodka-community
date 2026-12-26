@@ -1,4 +1,4 @@
-<script src="https://app.embed.im/snow.js" defer></script>
+
 
 
 # GTA6 > VODKA Community für Windows -- New RC 0.9.4 - 25.12.2026 
