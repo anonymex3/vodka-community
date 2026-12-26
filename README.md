@@ -14,7 +14,6 @@
 
 <p align="center">
   <a href="https://github.com/anonymex3/vodka-community/releases/tag/v0.9.4">Dateien und Prüfsummen</a> &nbsp;·&nbsp;
-  <a href="https://vodka-community-source.pages.dev/">Quellcode</a> &nbsp;·&nbsp;
   <a href="LICENSE">GPLv3+</a>
 </p>
 
@@ -137,7 +136,7 @@ Für das Setup verwende stattdessen `Get-FileHash ./VODKA-Setup.exe -Algorithm S
 
 ## Quellcode und Lizenz
 
-VODKA Community und der Wechselassistent stehen unter [GPL-3.0-or-later](LICENSE). Die [zugehörigen Quellarchive und Prüfsummen](https://vodka-community-source.pages.dev/) liegen auf Cloudflare. Grundlage ist der [gespiegelte Quellstand v0.9.2](https://git.gtahub.st/github/git.vodka.build--skuza--vodka/releases/tag/v0.9.2) von skuza und Mitwirkenden.
+VODKA Community und der Wechselassistent stehen unter [GPL-3.0-or-later](LICENSE). Die [zugehörigen Quellarchive und Prüfsummen](https://vodka-community-updates.pages.dev/#lizenz) liegen auf Cloudflare. Grundlage ist der [gespiegelte Quellstand v0.9.2](https://git.gtahub.st/github/git.vodka.build--skuza--vodka/releases/tag/v0.9.2) von skuza und Mitwirkenden.
 
 Dieses Repository enthält die Anleitungen, das Prüfskript und den [Wechselassistenten samt Tests](src). Für den Neubau des Assistenten legst du die unveränderte Windows-ZIP aus **Version 0.9.3** ins Hauptverzeichnis. Wähle ein neues Ausgabeverzeichnis.
 
