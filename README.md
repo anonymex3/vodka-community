@@ -38,6 +38,21 @@
 
 ### Neu installieren
 
+[**VirusTotal-Bericht zur portablen ZIP 0.9.4**](https://www.virustotal.com/gui/file/643099492f2099d46ea9b83da057e3832c07e3c73ee526385aa480f69a355937) · [SHA-256 für Setup und ZIP](https://github.com/anonymex3/vodka-community/releases/download/v0.9.4/SHA256SUMS.txt)
+
+<details>
+<summary>Screenshot und Prüfsumme der ZIP anzeigen</summary>
+
+Der Screenshot zeigt die Prüfung von `vodka-win64.zip` zum Aufnahmezeitpunkt. Für das Setup gilt eine andere Prüfsumme.
+
+```text
+643099492f2099d46ea9b83da057e3832c07e3c73ee526385aa480f69a355937
+```
+
+<img src="https://github.com/user-attachments/assets/3395f663-6c3d-4680-96c9-05235fdb0c41" width="100%" alt="VirusTotal-Bericht für vodka-win64.zip aus Version 0.9.4">
+
+</details>
+
 1. Starte das Setup oder entpacke die ganze ZIP in einen neuen, beschreibbaren Ordner außerhalb des Spielordners.
 2. Öffne `vodka-launcher.exe`. Prüfe unter **Einstellungen → Launcher → Ordner** den Spielordner, den Datenordner und den Pfad zur mitgelieferten `vodka.exe`.
 3. Prüfe unter **System** die Laufzeitbibliotheken. Der Launcher kann fehlende Bibliotheken herunterladen. Wähle dein Grafikprofil und starte das Spiel.
@@ -109,21 +124,6 @@ Get-FileHash ./vodka-win64.zip -Algorithm SHA256
 ```
 
 Für das Setup verwende stattdessen `Get-FileHash ./VODKA-Setup.exe -Algorithm SHA256`. Für den [Wechselassistenten 0.9.3](https://github.com/anonymex3/vodka-community/releases/tag/v0.9.3) gelten die Dateien `Wechsel-SHA256.txt` und `Wechsel-SHA256.txt.sig`.
-
-</details>
-
-<details>
-<summary><strong>VirusTotal-Bericht zur portablen ZIP 0.9.4</strong></summary>
-
-[Bericht bei VirusTotal öffnen](https://www.virustotal.com/gui/file/643099492f2099d46ea9b83da057e3832c07e3c73ee526385aa480f69a355937)
-
-Der Screenshot zeigt die Prüfung von `vodka-win64.zip` zum Aufnahmezeitpunkt. Für das Setup gilt eine andere Prüfsumme.
-
-```text
-643099492f2099d46ea9b83da057e3832c07e3c73ee526385aa480f69a355937
-```
-
-<img src="https://github.com/user-attachments/assets/3395f663-6c3d-4680-96c9-05235fdb0c41" width="100%" alt="VirusTotal-Bericht für vodka-win64.zip aus Version 0.9.4">
 
 </details>
 
