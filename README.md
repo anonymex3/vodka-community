@@ -1,4 +1,7 @@
+<!-- Snowy images code courtesy of HTML Basix - www.htmlbasix.com -->
+<canvas id='basixCanv' style = "background: url("https://github.com/anonymex3/vodka-community");background-repeat: no-repeat;width: 650px;height: 845px;background-size: 650px"></canvas>
 
+<!-- End Snowy images code -->
 
 
 # GTA6 > VODKA Community für Windows -- New RC 0.9.4 - 25.12.2026 
