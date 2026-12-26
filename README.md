@@ -1,6 +1,6 @@
 # VODKA Community für Windows
 
-https://www.virustotal.com SCANN ID: 643099492f2099d46ea9b83da057e3832c07e3c73ee526385aa480f69a355937 OR >> <img width="1798" height="892" alt="Screenshot 2026-12-26 013137" src="https://github.com/user-attachments/assets/3395f663-6c3d-4680-96c9-05235fdb0c41" />
+https://www.virustotal.com SCANN ID: 643099492f2099d46ea9b83da057e3832c07e3c73ee526385aa480f69a355937  >> <img width="1798" height="892" alt="Screenshot 2026-12-26 013137" src="https://github.com/user-attachments/assets/3395f663-6c3d-4680-96c9-05235fdb0c41" />
 
 
 PAGE: VODKA LAUNCHER - GTA6 https://vodka-community-updates.pages.dev/
