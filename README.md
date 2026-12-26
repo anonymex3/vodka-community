@@ -19,6 +19,7 @@
 
 <p align="center">
   <a href="https://vodka-community-updates.pages.dev/">Projektseite</a> &nbsp;·&nbsp;
+  <a href="https://discord.gg/tUavJMP3pr"><strong>Discord beitreten</strong></a> &nbsp;·&nbsp;
   <a href="https://t.me/VodkalauncherPC">Telegram</a> &nbsp;·&nbsp;
   <a href="https://github.com/anonymex3/vodka-community/issues">Support</a> &nbsp;·&nbsp;
   <a href="#windows-and-english-instructions">English</a>
@@ -107,6 +108,8 @@ Für das Setup verwende stattdessen `Get-FileHash ./VODKA-Setup.exe -Algorithm S
 
 **Future updates.** The launcher checks for updates at startup. Select the version number in the lower left to check manually. Downloads start only after you confirm.
 
+**Community & support.** [Join our Discord](https://discord.gg/tUavJMP3pr) for English and German chat, help with mods and a bug report template.
+
 ## Quellcode und Lizenz
 
 VODKA Community steht unter [GPL-3.0-or-later](LICENSE). Den [Quellcode und die Prüfsummen für 0.9.4](https://vodka-community-updates.pages.dev/#lizenz) findest du auf der Projektseite. Grundlage ist der [gespiegelte Quellstand v0.9.2](https://git.gtahub.st/github/git.vodka.build--skuza--vodka/releases/tag/v0.9.2) von skuza und Mitwirkenden.
@@ -117,6 +120,7 @@ Die Hinweise zu Komponenten Dritter stehen im Windows-Paket. Das Community-Proje
 
 <p align="center">
   <a href="https://github.com/anonymex3"><strong>XProjekte</strong></a> &nbsp;·&nbsp;
+  <a href="https://discord.gg/tUavJMP3pr">Discord</a> &nbsp;·&nbsp;
   <a href="https://t.me/VodkalauncherPC">Telegram-Kanal</a> &nbsp;·&nbsp;
   <a href="https://github.com/anonymex3/vodka-community/issues">Fragen und Fehler melden</a> &nbsp;·&nbsp;
   <a href="#schnellstart">Zum Schnellstart ↑</a>
