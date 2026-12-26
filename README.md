@@ -1,4 +1,8 @@
 <p align="center">
+  <a href="https://vodka-community-updates.pages.dev/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/start-ruhig.svg"><source media="(max-width: 680px)" srcset="./assets/start-mobil.svg"><img src="./assets/start.svg" width="100%" alt="VODKA Launcher Project ✦ A New Start"></picture></a>
+</p>
+
+<p align="center">
   <a href="https://vodka-community-updates.pages.dev/"><picture><source media="(max-width: 680px)" srcset="./assets/vodka-mobil.svg"><img src="./assets/vodka-desktop.svg" width="100%" alt="VODKA Community von XProjekte – zur Projektseite"></picture></a>
 </p>
 
