@@ -58,6 +58,8 @@ Der Screenshot zeigt die Prüfung von `vodka-win64.zip` zum Aufnahmezeitpunkt. F
 
 Du brauchst nur eine der beiden Dateien. Das **Windows-Setup** beginnt bei **00:12**, die **portable ZIP** bei **00:36**. Ab **01:07** richtest du den Launcher ein.
 
+https://github.com/user-attachments/assets/de3a28f1-5587-48c3-b3dd-db8e3009f606
+
 1. Starte das Setup oder entpacke die ganze ZIP in einen neuen, beschreibbaren Ordner außerhalb des Spielordners.
 2. Öffne `vodka-launcher.exe`. Prüfe unter **Einstellungen → Launcher → Ordner** den Spielordner, den Datenordner und den Pfad zur mitgelieferten `vodka.exe`.
 3. Prüfe unter **System** die Laufzeitbibliotheken. Der Launcher kann fehlende Bibliotheken herunterladen. Wähle dein Grafikprofil und starte das Spiel.
