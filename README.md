@@ -29,13 +29,18 @@
   <a href="#windows-and-english-instructions">English</a>
 </p>
 
-**VODKA Community** ist eine unabhängige Weiterentwicklung von VODKA 0.9.2 von skuza und Mitwirkenden. Du brauchst eigene Spieldateien. Der Launcher verwaltet deine Einstellungen, Mods und Spielstände und bietet dir neue Versionen beim Start an.
+**VODKA Community** ist eine unabhängige Weiterentwicklung von VODKA 0.9.2 von skuza und Mitwirkenden. Du brauchst eigene Spieldateien. Der Launcher verwaltet deine Einstellungen, Mods und Spielstände.
+
+> [!IMPORTANT]
+> **Noch auf 0.9.2?** Der ursprüngliche Launcher kennt unseren Update-Kanal nicht. Damit dir das nächste Community-Update automatisch angeboten wird, installiere einmalig **0.9.4**. Die Übergangsversion 0.9.3 kannst du überspringen.
+>
+> **Schon auf 0.9.4?** Du bist bereit. Wir testen gerade **0.9.5** und möchten euch das Update demnächst anbieten. [Was wir für 0.9.5 testen](#ausblick-auf-095)
 
 ## Schnellstart
 
 **Installiere direkt 0.9.4.** Das [Windows-Setup](https://github.com/anonymex3/vodka-community/releases/download/v0.9.4/VODKA-Setup.exe) führt dich durch die Installation. Für die portable Variante lade die [ZIP](https://github.com/anonymex3/vodka-community/releases/download/v0.9.4/vodka-win64.zip) herunter.
 
-**Du nutzt schon eine ältere Version?** Schließe Spiel und Launcher und sichere deinen Datenordner mit Spielständen und Einstellungen. Starte den Launcher erneut. Wenn er das Update anbietet, wähle **Aktualisieren & neu starten**. Ansonsten installiere 0.9.4 in einem neuen Ordner.
+**Beim Wechsel von 0.9.2** schließt du zuerst Spiel und Launcher. Sichere deinen Datenordner mit Spielständen und Einstellungen. Wähle für 0.9.4 einen neuen Ordner außerhalb des Spielverzeichnisses. Prüfe danach die Pfade und [übernimm deine Spielstände](#spielst%C3%A4nde-%C3%BCbernehmen), bevor du das Spiel startest.
 
 ### Neu installieren
 
@@ -74,11 +79,28 @@ https://github.com/user-attachments/assets/de3a28f1-5587-48c3-b3dd-db8e3009f606
 
 Öffne im neuen Launcher **Spielstände → Andere Ordner mit Spielständen**. Wähle den bisherigen Datenordner und dann **Importieren…**. Prüfe die Speicherplätze in der Vorschau und bestätige den Import in einen leeren Datenordner. Behalte deine Sicherung, bis du die Spielstände getestet hast.
 
-## Updates im Launcher
+<a name="updates-im-launcher"></a>
 
-Seit **0.9.4** ist der signierte Update-Kanal fest eingebaut. Beim Start sucht der Launcher automatisch nach neuen Versionen. Der Launcher prüft die Signatur der Versionsdaten. Erst nach deiner Bestätigung lädt er das Paket von GitHub und prüft die Dateigröße und die SHA-256-Prüfsumme.
+## Was sich von 0.9.2 auf 0.9.4 geändert hat
 
-**Warum gab es 0.9.3?** Diese Zwischenversion ermöglichte den Umstieg, weil der ursprüngliche Launcher keine Community-Updates erkennen konnte.
+| Funktion | So nutzt du sie in 0.9.4 |
+| --- | --- |
+| Community-Updates | Der signierte Update-Kanal ist eingebaut. Beim Start sucht der Launcher automatisch nach neuen Versionen. Ein Klick auf die Versionsnummer unten links startet die Suche von Hand. |
+| Spielstände | Der Launcher sucht auch in früheren Datenordnern. Du wählst aus, welche Spielstände du importierst. Die Community-Version speichert ihre Launcher-Einstellungen separat. |
+| Mods testen | Wähle über den Pfeil neben **Spielen** einen Start ohne native Mods. Dein gespeichertes Profil und VISE bleiben unverändert. |
+| Installation prüfen | `Installation-pruefen.cmd` prüft offline, ob Launcher und Kern zusammenpassen, und meldet fehlende oder veränderte Dateien unter den 184 mitgelieferten Shader-Dateien. |
+
+**Wie kommt das nächste Update zu dir?** Der Launcher prüft die Signatur der Versionsdaten. Sobald wir 0.9.5 freigeben, bietet dir 0.9.4 das Update beim nächsten Start mit Internetverbindung an. Erst wenn du **Aktualisieren & neu starten** wählst, lädt der Launcher das Paket von GitHub. Vor der Installation prüft er Dateigröße und SHA-256-Prüfsumme.
+
+## Ausblick auf 0.9.5
+
+**0.9.5 ist noch im Test.** Der öffentliche Download bleibt bei 0.9.4. Die folgenden Änderungen sind für das nächste Update geplant. Einen festen Termin gibt es noch nicht.
+
+- **Dateien und DLLs reparieren.** Unter **System → Dateien prüfen** listet der Launcher fehlende oder beschädigte Komponenten auf. Nach Bestätigung stellt er mitgelieferte Shader aus dem Launcher und den VODKA-Kern aus der passenden ZIP wieder her. Unterstützte DLLs kann er aus geprüften Paketen nachladen. Spieldateien, Mods und Spielstände ersetzt er dabei nicht.
+- **Start mit mehreren Mods.** Die Mod-Liste lädt im Hintergrund. Das Protokoll zeigt den Start jeder nativen Mod und markiert Ladezeiten ab einer halben Sekunde. Das hilft dir, einen langsamen Start einzugrenzen.
+- **Grafik und Shader.** Die Profile für Series S und Series X gehen besser mit unvollständigen Texturdaten um. Beschädigte Einträge im Shader-Cache können neu aufgebaut werden. Nach längeren Hängern setzt die adaptive Bildsteuerung neu an.
+- **Optionales Profil „VRAM sparen“.** Es senkt Texturdetails und Sichtweite, nutzt FSR im Leistungsmodus und schaltet die Zwischenbildberechnung aus. Das Bild kann weicher wirken. Mit **Rückgängig** stellst du die vorherigen Werte wieder her.
+- **Neon und Support.** Neue Konfigurationen verwenden Neon als Standard. Bestehende Farben bleiben erhalten. Bei Fragen oder Abstürzen führt der Support-Link direkt zum GitHub-Projekt. Diagnoseberichte bleiben bei dir.
 
 ## Voraussetzungen und Prüfung
 
@@ -114,9 +136,11 @@ Für das Setup verwende stattdessen `Get-FileHash ./VODKA-Setup.exe -Algorithm S
 
 **New installation.** Use the [Windows setup](https://github.com/anonymex3/vodka-community/releases/download/v0.9.4/VODKA-Setup.exe) or extract the [portable ZIP](https://github.com/anonymex3/vodka-community/releases/download/v0.9.4/vodka-win64.zip) into a new folder. Start `vodka-launcher.exe` and check the game and data directories. You need your own game files.
 
-**Upgrading?** Close the game and launcher and back up your data folder. If the launcher offers the update, choose **Update & Restart**. Otherwise, install 0.9.4 in a new folder. Check the paths and import your saves into an empty data folder before playing.
+**Coming from 0.9.2?** The original launcher cannot discover Community updates. Close the game and launcher, back up your data folder and install 0.9.4 directly in a new folder. You can skip 0.9.3. Check the paths and import your saves into an empty data folder before playing. You can now check the bundled shaders offline and launch once without native mods while keeping your profile.
 
-**Future updates.** The launcher checks for updates at startup. Select the version number in the lower left to check manually. Downloads start only after you confirm.
+**Already on 0.9.4?** The built-in channel checks for updates at startup. Once we release 0.9.5, the launcher will offer it the next time you start it online. You can also click the version number in the lower left. Choose **Update & Restart** to confirm the download.
+
+**Coming up in 0.9.5.** We’re testing repairs for bundled files and supported DLLs, background mod scanning, slow mod diagnostics, texture and shader cache fixes for Series S and Series X, and an optional Save VRAM preset. Neon will be the default for new configurations. Your existing colours will stay in place. The update is still in testing and has no fixed release date.
 
 **Community & support.** [Join our Discord](https://discord.gg/tUavJMP3pr) for English and German chat, help with mods and a bug report template.
 
