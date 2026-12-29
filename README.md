@@ -18,6 +18,8 @@
 
 <p align="center">
   <a href="https://github.com/anonymex3/vodka-community/releases/tag/v0.9.4">Dateien und Prüfsummen</a> &nbsp;·&nbsp;
+  <a href="NACHWEIS.md"><strong>Herkunft und Echtheit prüfen</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/anonymex3/vodka-community/issues/5">Feedback zu 0.9.4</a> &nbsp;·&nbsp;
   <a href="LICENSE">GPLv3+</a>
 </p>
 
@@ -26,10 +28,12 @@
   <a href="https://discord.gg/tUavJMP3pr"><strong>Discord beitreten</strong></a> &nbsp;·&nbsp;
   <a href="https://t.me/VodkalauncherPC">Telegram</a> &nbsp;·&nbsp;
   <a href="https://github.com/anonymex3/vodka-community/issues">Support</a> &nbsp;·&nbsp;
+  <a href="#ausblick-auf-095">Fortschritt 0.9.5</a> &nbsp;·&nbsp;
+  <a href="CONTRIBUTING.md">Mitmachen</a> &nbsp;·&nbsp;
   <a href="#windows-and-english-instructions">English</a>
 </p>
 
-**VODKA Community** ist eine unabhängige Weiterentwicklung von VODKA 0.9.2 von skuza und Mitwirkenden. Du brauchst eigene Spieldateien. Der Launcher verwaltet deine Einstellungen, Mods und Spielstände.
+**[XProjekte (@anonymex3)](https://github.com/anonymex3)** führt VODKA 0.9.2 von skuza und Mitwirkenden als unabhängiges Community-Projekt weiter. Der Launcher verwaltet deine Einstellungen, Mods und Spielstände. Du brauchst eigene Spieldateien.
 
 > [!IMPORTANT]
 > **Noch auf 0.9.2?** Der ursprüngliche Launcher kennt unseren Update-Kanal nicht. Damit dir das nächste Community-Update automatisch angeboten wird, installiere einmalig **0.9.4**. Die Übergangsversion 0.9.3 kannst du überspringen.
@@ -94,9 +98,20 @@ https://github.com/user-attachments/assets/de3a28f1-5587-48c3-b3dd-db8e3009f606
 
 ## Ausblick auf 0.9.5
 
-**0.9.5 ist noch im Test.** Der öffentliche Download bleibt bei 0.9.4. Die folgenden Änderungen sind für das nächste Update geplant. Einen festen Termin gibt es noch nicht.
+**0.9.5 ist noch im Test.** Öffentlich verfügbar ist weiterhin **0.9.4**. In den vier Issues siehst du, was bereits funktioniert und welche Tests noch ausstehen. Einen festen Veröffentlichungstermin gibt es noch nicht.
 
-- **Dateien und DLLs reparieren.** Unter **System → Dateien prüfen** listet der Launcher fehlende oder beschädigte Komponenten auf. Nach Bestätigung stellt er mitgelieferte Shader aus dem Launcher und den VODKA-Kern aus der passenden ZIP wieder her. Unterstützte DLLs kann er aus geprüften Paketen nachladen. Spieldateien, Mods und Spielstände ersetzt er dabei nicht.
+| Zum Teststand auf GitHub | Geplante Änderungen |
+| --- | --- |
+| [#1 Windows-Booster](https://github.com/anonymex3/vodka-community/issues/1) | Unter **System → Windows-Booster** kannst du für die Dauer des Spiels „Höchstleistung“ wählen. Der Schalter ist anfangs aus und unabhängig von der Grafik. |
+| [#2 Dateien und DLLs](https://github.com/anonymex3/vodka-community/issues/2) | Unter **System → Systemzustand → Dateien prüfen** siehst du fehlende und veränderte Dateien. Du kannst die vorgeschlagenen Reparaturen einzeln prüfen. |
+| [#3 Grafikprofil PS5 Pro](https://github.com/anonymex3/vodka-community/issues/3) | Wechsle zwischen „Qualität“ und „Ausgewogen“. Das PC-Profil verwendet weiterhin die Series-X-Basis. |
+| [#4 Mods, Shader und Design](https://github.com/anonymex3/vodka-community/issues/4) | Finde langsame Mods im Startprotokoll, teste „VRAM sparen“ und lerne das neue Neon-Design kennen. |
+
+**Du möchtest mithelfen?** Ergänze deine Beobachtungen direkt im passenden Issue. Für Änderungen an den öffentlichen Projektdateien kannst du [einen Fork erstellen](https://github.com/anonymex3/vodka-community/fork). Die [Anleitung zur Mitarbeit](CONTRIBUTING.md) zeigt dir auf Deutsch und Englisch, wie du deine Änderungen als Pull Request einreichst.
+
+### Weitere Änderungen im Test
+
+- **Reparatur.** Nach Bestätigung stellt der Launcher mitgelieferte Shader aus seiner eigenen Kopie und den VODKA-Kern aus der passenden ZIP wieder her. Unterstützte DLLs kann er aus geprüften Paketen nachladen. Spieldateien, Mods und Spielstände bleiben erhalten.
 - **Start mit mehreren Mods.** Die Mod-Liste lädt im Hintergrund. Das Protokoll zeigt den Start jeder nativen Mod und markiert Ladezeiten ab einer halben Sekunde. Das hilft dir, einen langsamen Start einzugrenzen.
 - **Grafik und Shader.** Die Profile für Series S und Series X gehen besser mit unvollständigen Texturdaten um. Beschädigte Einträge im Shader-Cache können neu aufgebaut werden. Nach längeren Hängern setzt die adaptive Bildsteuerung neu an.
 - **Optionales Profil „VRAM sparen“.** Es senkt Texturdetails und Sichtweite, nutzt FSR im Leistungsmodus und schaltet die Zwischenbildberechnung aus. Das Bild kann weicher wirken. Mit **Rückgängig** stellst du die vorherigen Werte wieder her.
@@ -140,7 +155,11 @@ Für das Setup verwende stattdessen `Get-FileHash ./VODKA-Setup.exe -Algorithm S
 
 **Already on 0.9.4?** The built-in channel checks for updates at startup. Once we release 0.9.5, the launcher will offer it the next time you start it online. You can also click the version number in the lower left. Choose **Update & Restart** to confirm the download.
 
-**Coming up in 0.9.5.** We’re testing repairs for bundled files and supported DLLs, background mod scanning, slow mod diagnostics, texture and shader cache fixes for Series S and Series X, and an optional Save VRAM preset. Neon will be the default for new configurations. Your existing colours will stay in place. The update is still in testing and has no fixed release date.
+**Follow the work on 0.9.5.** We’re testing an optional [Windows boost tab](https://github.com/anonymex3/vodka-community/issues/1), [file checks and DLL repairs](https://github.com/anonymex3/vodka-community/issues/2), [Quality and Balanced modes for the PS5 Pro PC preset](https://github.com/anonymex3/vodka-community/issues/3) and [mod startup, shader cache fixes and the Neon theme](https://github.com/anonymex3/vodka-community/issues/4). The public download is still 0.9.4. There is no fixed date for 0.9.5.
+
+**Using 0.9.4?** [Check the project's origins and verify your download](NACHWEIS.md#english) or [share feedback on the current release](https://github.com/anonymex3/vodka-community/issues/5).
+
+**Want to contribute?** Comment on an issue or [learn how to fork the public project and open a pull request](CONTRIBUTING.md#contributing-to-vodka-community).
 
 **Community & support.** [Join our Discord](https://discord.gg/tUavJMP3pr) for English and German chat, help with mods and a bug report template.
 
