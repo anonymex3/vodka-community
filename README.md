@@ -12,6 +12,12 @@
 </p>
 
 <p align="center">
+  <strong>Wir entwickeln den VODKA Launcher weiter.</strong><br>
+  In den <a href="https://github.com/anonymex3/vodka-community/issues"><strong>GitHub-Issues</strong></a> könnt ihr mitverfolgen, welche Fehler wir untersuchen, was wir ändern und wie die Tests laufen.<br>
+  <sub>Der aktuelle Download bleibt bei Version 0.9.4.</sub>
+</p>
+
+<p align="center">
   <a href="https://github.com/anonymex3/vodka-community/releases/download/v0.9.4/VODKA-Setup.exe"><picture><source media="(max-width: 680px)" srcset="./assets/setup-mobil.svg"><img src="./assets/setup.svg" width="48%" alt="Windows-Setup für VODKA Community 0.9.4 herunterladen"></picture></a>&nbsp;
   <a href="https://github.com/anonymex3/vodka-community/releases/download/v0.9.4/vodka-win64.zip"><picture><source media="(max-width: 680px)" srcset="./assets/zip-mobil.svg"><img src="./assets/zip.svg" width="48%" alt="Portable ZIP für VODKA Community 0.9.4 herunterladen"></picture></a>
 </p>
